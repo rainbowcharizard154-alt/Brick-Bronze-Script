@@ -33,12 +33,14 @@ loadstring(game:HttpGet(('https://pastefy.app/rThZlLfX/raw'),true))()
 [Auto Farm]
 
 [!] Auto Battle {Select a Move #}
-[!] EXP Farm {Continuously Battles}
+[!] Skip Animations
+[!] Save after Battle {Saves game after Every Battle}
 
 [Main]
 
 [!] Adventure Assist {Heal Party}
 [!] Heal after Every Battle
+[!] Fast Load {Skips Battle Entrance Scene}
 
 [Player]
 
@@ -46,14 +48,17 @@ loadstring(game:HttpGet(('https://pastefy.app/rThZlLfX/raw'),true))()
 [!] Anti-Idle {Prevents from Being Kicked}
 [!] Essentials {Skip Nickname}
 
-[Arcade]
+[Market]
 
-[!] Market {Buy from anywhere}
+[!] Arcade {Buy from anywhere}
 [!] Tix Giver {Autofarm Tix}
 [!] Auto Sell {Allows you to sell Items Anywhere}
+[!] Dupe Items 
 
 [Misc]
 
 [!] Set FPS
 [!] Rejoin
+[!] Fast Text
+[!] Load/Save Config
 ```
