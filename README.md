@@ -47,6 +47,7 @@ loadstring(game:HttpGet(('https://pastefy.app/rThZlLfX/raw'),true))()
 [!] Player Exploits {Speed, Repel, CTRL TP, Noclip}
 [!] Anti-Idle {Prevents from Being Kicked}
 [!] Essentials {Skip Nickname}
+[!] Auto Buy {Continously Purchases Selected item}
 
 [Market]
 
