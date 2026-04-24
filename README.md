@@ -25,7 +25,7 @@ loadstring(game:HttpGet(('https://pastefy.app/rThZlLfX/raw'),true))()
 [Auto Finder]
 
 [!] Auto Catcher {Select a certain pokeball}
-[!] Shiny Whitelist/Only Shinies/Shinies Passive
+[!] Shiny Whitelist/Only Shinies/Shinies Passive/ Only Legendaries
 [!] Auto Finder {Fishing}
 [!] Target Information {Type, Level, Species etc}
 [!] Webhook Logs {Displays Information About an Encounter}
@@ -41,6 +41,9 @@ loadstring(game:HttpGet(('https://pastefy.app/rThZlLfX/raw'),true))()
 [!] Adventure Assist {Heal Party}
 [!] Heal after Every Battle
 [!] Fast Load {Skips Battle Entrance Scene}
+[!] Toggle RoPowers {Shiny RP, Legendary RP}
+[!] Open Markets {PokeCenter, Battle Shop, etc}
+[!] Speed-up Text
 
 [Player]
 
@@ -48,13 +51,16 @@ loadstring(game:HttpGet(('https://pastefy.app/rThZlLfX/raw'),true))()
 [!] Anti-Idle {Prevents from Being Kicked}
 [!] Essentials {Skip Nickname}
 [!] Auto Buy {Continously Purchases Selected item}
+[!] Display Pokemon Data
+[!] Skip Storyline
 
 [Market]
 
 [!] Arcade {Buy from anywhere}
 [!] Tix Giver {Autofarm Tix}
 [!] Auto Sell {Allows you to sell Items Anywhere}
-[!] Dupe Items 
+[!] Dupe Items
+[!] Open PC {From anywhere]
 
 [Misc]
 
