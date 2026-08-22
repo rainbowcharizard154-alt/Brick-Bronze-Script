@@ -20,7 +20,7 @@ getgenv().Webhook = ""
 loadstring(game:HttpGet(('https://pastefy.app/rThZlLfX/raw'),true))()
 ```
 
-**Buy a Key Here** https://discord.gg/SEWVxcYuCP
+**Buy a Key Here** https://discord.gg/Trj5zknfG5
 ```
 [Auto Finder]
 
@@ -29,6 +29,8 @@ loadstring(game:HttpGet(('https://pastefy.app/rThZlLfX/raw'),true))()
 [!] Auto Finder {Fishing}
 [!] Target Information {Type, Level, Species etc}
 [!] Webhook Logs {Displays Information About an Encounter}
+[!] Switch Time of Day for Certain Pokémon
+[!] Auto find specific Locations {Headbutts, + more}
 
 [Auto Farm]
 
@@ -44,14 +46,15 @@ loadstring(game:HttpGet(('https://pastefy.app/rThZlLfX/raw'),true))()
 [!] Toggle RoPowers {Shiny RP, Legendary RP}
 [!] Open Markets {PokeCenter, Battle Shop, etc}
 [!] Speed-up Text
+[!] Trainer Repel {Walk past Trainers Undetected}
 
 [Player]
 
 [!] Player Exploits {Speed, Repel, CTRL TP, Noclip}
 [!] Anti-Idle {Prevents from Being Kicked}
 [!] Essentials {Skip Nickname}
-[!] Auto Buy {Continously Purchases Selected item}
-[!] Display Pokemon Data
+[!] Auto Buy {Continuously Purchases Selected item}
+[!] Display Pokémon Data
 [!] Skip Storyline
 
 [Market]
@@ -61,6 +64,14 @@ loadstring(game:HttpGet(('https://pastefy.app/rThZlLfX/raw'),true))()
 [!] Auto Sell {Allows you to sell Items Anywhere}
 [!] Dupe Items
 [!] Open PC {From anywhere]
+[!] Dupe Pokémon
+[!] Instant Rewards {Claims Raid Rewards Instantly}
+
+[Daycare]
+
+[!] Auto Take Egg {Grabs Egg when Available}
+[!] Walks Egg Automatically {Sweeps Hatching process}
+[!] Daycare Options {Allows you leave/take Pokémon Remotely}
 
 [Misc]
 
@@ -68,4 +79,5 @@ loadstring(game:HttpGet(('https://pastefy.app/rThZlLfX/raw'),true))()
 [!] Rejoin
 [!] Fast Text
 [!] Load/Save Config
+[!] Chunk Loader {Loads any city/place in the game}
 ```
